@@ -17,6 +17,42 @@
 
     <el-row :gutter="16" style="margin-top: 16px">
       <el-col :xs="24" :lg="16">
+        <el-card header="各课程平均分对比">
+          <div class="bar-list">
+            <div class="bar-row" v-for="c in courseStats" :key="c.courseId">
+              <span class="bar-name" :title="c.courseName">{{ c.courseName }}</span>
+              <div class="bar-track">
+                <div class="bar-fill" :style="{ width: (c.avgScore ?? 0) + '%' }"></div>
+              </div>
+              <span class="bar-val">{{ c.avgScore }}</span>
+            </div>
+          </div>
+        </el-card>
+      </el-col>
+      <el-col :xs="24" :lg="8">
+        <el-card header="全校成绩等级分布">
+          <div class="stack-bar">
+            <div
+              v-for="g in gradeDist"
+              :key="g.grade"
+              class="stack-seg"
+              :style="{ width: percent(g.count) + '%', background: gradeColor[g.grade] }"
+            ></div>
+          </div>
+          <div class="legend-list">
+            <div class="legend-row" v-for="g in gradeDist" :key="g.grade">
+              <span class="legend-dot" :style="{ background: gradeColor[g.grade] }"></span>
+              <span class="legend-name">{{ g.grade }}</span>
+              <span class="legend-count">{{ g.count }} 人</span>
+              <span class="legend-pct">{{ percent(g.count) }}%</span>
+            </div>
+          </div>
+        </el-card>
+      </el-col>
+    </el-row>
+
+    <el-row :gutter="16" style="margin-top: 16px">
+      <el-col :xs="24">
         <el-card header="全校各课程成绩统计">
           <el-table :data="courseStats" border stripe>
             <el-table-column prop="courseName" label="课程" min-width="160" />
@@ -32,22 +68,12 @@
           </el-table>
         </el-card>
       </el-col>
-      <el-col :xs="24" :lg="8">
-        <el-card header="全校成绩等级分布">
-          <div v-for="g in gradeDist" :key="g.grade" class="dist-row">
-            <span class="dist-label">{{ g.grade }}</span>
-            <el-progress :percentage="distPercent(g.count)" :stroke-width="14" />
-            <span class="dist-count">{{ g.count }} 人</span>
-          </div>
-          <el-empty v-if="!gradeDist.length" description="暂无数据" />
-        </el-card>
-      </el-col>
     </el-row>
   </div>
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { User, Avatar, Notebook, DocumentChecked } from '@element-plus/icons-vue'
 import request from '../../api/request'
 
@@ -62,9 +88,19 @@ const cards = [
   { label: '成绩记录', key: 'scoreCount', icon: DocumentChecked, bg: '#f1ebff', color: '#9b6ff0' }
 ]
 
-function distPercent(count) {
-  const total = gradeDist.value.reduce((sum, g) => sum + Number(g.count), 0)
-  return total ? Math.round((count / total) * 100) : 0
+const gradeColor = {
+  优秀: '#13b8a6',
+  良好: '#3b6ef6',
+  中等: '#f0a020',
+  及格: '#909399',
+  不及格: '#f56c6c'
+}
+
+const gradeTotal = computed(() => gradeDist.value.reduce((sum, g) => sum + Number(g.count), 0))
+
+function percent(count) {
+  if (!gradeTotal.value) return '0.0'
+  return ((Number(count) / gradeTotal.value) * 100).toFixed(1)
 }
 
 onMounted(async () => {
@@ -85,19 +121,92 @@ onMounted(async () => {
   border-radius: 8px;
 }
 
-.dist-row {
+.bar-list {
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.bar-row {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
-.dist-label {
-  width: 50px;
+.bar-name {
+  width: 150px;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: #475669;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.dist-count {
-  width: 60px;
+.bar-track {
+  flex: 1;
+  height: 14px;
+  background: #f0f3fa;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: #3b6ef6;
+  border-radius: 7px;
+}
+
+.bar-val {
+  width: 44px;
+  text-align: right;
+  font-size: 12px;
+  color: #475669;
+}
+
+.stack-bar {
+  display: flex;
+  height: 22px;
+  border-radius: 11px;
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.stack-seg {
+  height: 100%;
+}
+
+.legend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #475669;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.legend-name {
+  width: 56px;
+}
+
+.legend-count {
+  flex: 1;
+}
+
+.legend-pct {
+  width: 56px;
   text-align: right;
   color: #606266;
 }
