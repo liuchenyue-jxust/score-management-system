@@ -1,0 +1,463 @@
+# Dimension 2: paragraph layout
+source: C:\Users\刘晨玥\Doubao\chats\2026-12-24\new-chat\score-management-system\docs\report\report.docx
+location_base: /word/document.xml/w:body/
+syntax: [P<n> ...] starts a paragraph; listed defaults apply when omitted; other missing attributes are unset/inherited; null overrides a default with unset/inherited.
+defaults: part="word/document.xml"
+definitions: @v1 indent={"leftChars":"-135","left":"-282","rightChars":"-230","right":"-483","hanging":"1"}; @v2 spacing={"line":"300","lineRule":"auto"}; @v3 tabs=[{"val":"right","leader":"dot","pos":"8296"}]; @v4 spacing={"line":"360","lineRule":"auto"}; @v5 tabs=[{"val":"left","pos":"1348"}]; @v6 spacing={"line":"400","lineRule":"exact"}; @v7 spacing={"before":"0","beforeAutospacing":"0","after":"0","afterAutospacing":"0","line":"400","lineRule":"exact"}; @v8 indent={"leftChars":"200","left":"420","firstLine":"482"}
+text_policy: full text is emitted without truncation.
+omitted: record_type=paragraph; repeated default values; xpath because it equals location; raw XML.
+normalized: loc is body[/row/cell/block] indexes relative to location_base; @v references definitions; line_spacing duplicates spacing.line; border XML is losslessly compacted by tag and attributes.
+
+[P1 section=1 loc=1 align="center" indent={"firstLine":"420"} special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[1]/w:r[1]/w:fldChar"},{"tag":"w:fldData","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[1]/w:r[1]/w:fldChar/w:fldData"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[1]/w:r[2]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[1]/w:r[4]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[1]/w:r[5]/w:fldChar"}]]
+江西理工大学工业软件学院
+
+[P2 section=1 loc=2 align="center" indent=@v1]
+<empty/>
+
+[P3 section=1 loc=3 indent=@v1 tabs=[{"val":"left","pos":"70"}]]
+	
+
+[P4 section=1 loc=4 align="center" indent=@v1]
+《Java Web应用》
+
+[P5 section=1 loc=5 align="center" indent=@v1]
+课程设计报告
+
+[P6 section=1 loc=6 align="center" indent=@v1]
+2026-2027学年第一学期
+
+[P7 section=1 loc=7 align="center" spacing=@v2]
+<empty/>
+
+[P8 section=1 loc=8 align="center" spacing=@v2]
+<empty/>
+
+[P9 section=1 table=1 row=1 cell=1 loc=9/1/1/2 align="center" spacing=@v2]
+课程名称：
+
+[P10 section=1 table=1 row=1 cell=2 loc=9/1/2/2 align="center" spacing=@v2]
+Java Web应用
+
+[P11 section=1 table=1 row=2 cell=1 loc=9/2/1/2 align="center" spacing=@v2]
+题目：
+
+[P12 section=1 table=1 row=2 cell=2 loc=9/2/2/2 align="center" spacing=@v2]
+<empty/>
+
+[P13 section=1 table=1 row=3 cell=1 loc=9/3/1/2 align="center" spacing=@v2]
+专业班级：
+
+[P14 section=1 table=1 row=3 cell=2 loc=9/3/2/2 align="center" spacing=@v2]
+<empty/>
+
+[P15 section=1 table=1 row=4 cell=1 loc=9/4/1/2 align="center" spacing=@v2]
+姓名：
+
+[P16 section=1 table=1 row=4 cell=2 loc=9/4/2/2 align="center" spacing=@v2]
+<empty/>
+
+[P17 section=1 table=1 row=5 cell=1 loc=9/5/1/2 align="center" spacing=@v2]
+学号：
+
+[P18 section=1 table=1 row=5 cell=2 loc=9/5/2/2 align="center" spacing=@v2]
+<empty/>
+
+[P19 section=1 table=1 row=6 cell=1 loc=9/6/1/2 align="center" spacing=@v2]
+指导教师：
+
+[P20 section=1 table=1 row=6 cell=2 loc=9/6/2/2 align="center" spacing=@v2]
+刘廷苍
+
+[P21 section=1 table=1 row=7 cell=1 loc=9/7/1/2 align="center" spacing=@v2]
+<empty/>
+
+[P22 section=1 table=1 row=7 cell=2 loc=9/7/2/2 align="center" spacing=@v2]
+<empty/>
+
+[P23 section=1 table=1 row=8 cell=1 loc=9/8/1/2 align="center" spacing=@v2]
+2026年12月31日
+
+[P24 section=1 loc=10 align="center" indent=@v1 tabs=[{"val":"left","pos":"6480"},{"val":"left","pos":"6691"}]]
+<empty/>
+
+[P25 section=1 loc=11 align="center"]
+
+目  录
+
+[P26 section=1 loc=12 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[11]/w:r[1]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[11]/w:r[2]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[11]/w:r[3]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[11]/w:r[6]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[11]/w:r[7]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[11]/w:r[8]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[11]/w:r[9]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[11]/w:r[11]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[11]/w:r[13]/w:fldChar"}]]
+一 引言	1
+
+[P27 section=1 loc=13 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[12]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[12]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[12]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[12]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[12]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[12]/w:r[10]/w:fldChar"}]]
+1.1 项目介绍	1
+
+[P28 section=1 loc=14 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[13]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[13]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[13]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[13]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[13]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[13]/w:r[10]/w:fldChar"}]]
+1.2 系统开发环境	1
+
+[P29 section=1 loc=15 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[14]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[14]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[14]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[14]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[14]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[14]/w:r[10]/w:fldChar"}]]
+1.3 主要技术与工具简介	1
+
+[P30 section=1 loc=16 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[15]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[15]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[15]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[15]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[15]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[15]/w:r[10]/w:fldChar"}]]
+二 需求分析	1
+
+[P31 section=1 loc=17 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[16]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[16]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[16]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[16]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[16]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[16]/w:r[10]/w:fldChar"}]]
+2.1 功能需求	1
+
+[P32 section=1 loc=18 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[17]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[17]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[17]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[17]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[17]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[17]/w:r[10]/w:fldChar"}]]
+2.2 非功能需求（性能、安全性、可用性等）	1
+
+[P33 section=1 loc=19 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[18]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[18]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[18]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[18]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[18]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[18]/w:r[10]/w:fldChar"}]]
+三 系统设计	1
+
+[P34 section=1 loc=20 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[19]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[19]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[19]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[19]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[19]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[19]/w:r[10]/w:fldChar"}]]
+3.1 系统总体结构	1
+
+[P35 section=1 loc=21 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[20]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[20]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[20]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[20]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[20]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[20]/w:r[10]/w:fldChar"}]]
+3.2 功能模块划分与设计	1
+
+[P36 section=1 loc=22 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[21]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[21]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[21]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[21]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[21]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[21]/w:r[10]/w:fldChar"}]]
+3.2.1 表现层设计（接口设计）	1
+
+[P37 section=1 loc=23 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[22]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[22]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[22]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[22]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[22]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[22]/w:r[10]/w:fldChar"}]]
+3.2.2 业务层设计（核心业务逻辑、方法实现）	1
+
+[P38 section=1 loc=24 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[23]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[23]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[23]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[23]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[23]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[23]/w:r[10]/w:fldChar"}]]
+3.2.3 持久层设计（Mapper接口）	1
+
+[P39 section=1 loc=25 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[24]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[24]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[24]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[24]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[24]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[24]/w:r[10]/w:fldChar"}]]
+3.3 数据库设计	1
+
+[P40 section=1 loc=26 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[25]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[25]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[25]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[25]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[25]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[25]/w:r[10]/w:fldChar"}]]
+3.3.1 E-R图	1
+
+[P41 section=1 loc=27 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[26]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[26]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[26]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[26]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[26]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[26]/w:r[10]/w:fldChar"}]]
+3.3.2 数据表结构	1
+
+[P42 section=1 loc=28 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[27]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[27]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[27]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[27]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[27]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[27]/w:r[10]/w:fldChar"}]]
+3.4 界面设计	1
+
+[P43 section=1 loc=29 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[28]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[28]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[28]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[28]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[28]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[28]/w:r[10]/w:fldChar"}]]
+四 系统实现	2
+
+[P44 section=1 loc=30 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[29]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[29]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[29]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[29]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[29]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[29]/w:r[10]/w:fldChar"}]]
+4.1 开发环境配置	2
+
+[P45 section=1 loc=31 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[30]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[30]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[30]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[30]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[30]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[30]/w:r[10]/w:fldChar"}]]
+4.3 主要功能模块实现	2
+
+[P46 section=1 loc=32 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[31]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[31]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[31]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[31]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[31]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[31]/w:r[10]/w:fldChar"}]]
+4.3.1 用户登录/注册模块	2
+
+[P47 section=1 loc=33 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[32]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[32]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[32]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[32]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[32]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[32]/w:r[10]/w:fldChar"}]]
+4.3.2 业务功能模块1	2
+
+[P48 section=1 loc=34 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[33]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[33]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[33]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[33]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[33]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[33]/w:r[10]/w:fldChar"}]]
+4.3.3 业务功能模块2	2
+
+[P49 section=1 loc=35 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[34]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[34]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[34]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[34]/w:r[10]/w:fldChar"}]]
+五 系统测试	2
+
+[P50 section=1 loc=36 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[35]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[35]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[35]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[35]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[35]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[35]/w:r[10]/w:fldChar"}]]
+5.1 测试环境	2
+
+[P51 section=1 loc=37 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[36]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[36]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[36]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[36]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[36]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[36]/w:r[10]/w:fldChar"}]]
+5.2 功能测试用例及结果	2
+
+[P52 section=1 loc=38 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[37]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[37]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[37]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[37]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[37]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[37]/w:r[10]/w:fldChar"}]]
+5.3 性能与兼容性测试（如有）	2
+
+[P53 section=1 loc=39 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[38]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[38]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[38]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[38]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[38]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[38]/w:r[10]/w:fldChar"}]]
+六 部署与运行说明	2
+
+[P54 section=1 loc=40 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[39]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[39]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[39]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[39]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[39]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[39]/w:r[10]/w:fldChar"}]]
+6.1 部署步骤	2
+
+[P55 section=1 loc=41 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[40]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[40]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[40]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[40]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[40]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[40]/w:r[10]/w:fldChar"}]]
+6.2 系统运行环境要求与访问方式	2
+
+[P56 section=1 loc=42 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[41]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[41]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[41]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[41]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[41]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[41]/w:r[10]/w:fldChar"}]]
+七 总结与展望	2
+
+[P57 section=1 loc=43 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[42]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[42]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[42]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[42]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[42]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[42]/w:r[10]/w:fldChar"}]]
+7.1 项目总结	2
+
+[P58 section=1 loc=44 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[43]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[43]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[43]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[43]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[43]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[43]/w:r[10]/w:fldChar"}]]
+7.2 遇到的问题及解决方法	3
+
+[P59 section=1 loc=45 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[44]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[44]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[44]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[44]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[44]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[44]/w:r[10]/w:fldChar"}]]
+7.3 系统不足与改进方向	3
+
+[P60 section=1 loc=46 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[45]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[45]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[45]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[45]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[45]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[45]/w:r[10]/w:fldChar"}]]
+附录（可选）	3
+
+[P61 section=1 loc=47 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[46]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[46]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[46]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[46]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[46]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[46]/w:r[10]/w:fldChar"}]]
+附录1：主要源代码目录结构	3
+
+[P62 section=1 loc=48 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[47]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[47]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[47]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[47]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[47]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[47]/w:r[10]/w:fldChar"}]]
+附录2：数据库建表SQL脚本	3
+
+[P63 section=1 loc=49 style="TOC1" tabs=@v3 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[48]/w:r[3]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[48]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[48]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[48]/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[48]/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[48]/w:r[10]/w:fldChar"}]]
+附录3：系统运行截图	3
+
+[P64 section=1 loc=50 align="left" spacing={"line":"440","lineRule":"exact"} special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[49]/w:r/w:fldChar"}]]
+<empty/>
+
+[P65 section=1 loc=51]
+<empty/>
+
+[P66 section=2 loc=52 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"0","w:name":"_Toc230122570"},"location":"/w:document/w:body/w:p[51]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"0"},"location":"/w:document/w:body/w:p[51]/w:bookmarkEnd"}]]
+一 引言
+
+[P67 section=2 loc=53 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"1","w:name":"_Toc230122571"},"location":"/w:document/w:body/w:p[52]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"1"},"location":"/w:document/w:body/w:p[52]/w:bookmarkEnd"}]]
+1.1 项目介绍
+
+[P68 section=2 loc=54 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P69 section=2 loc=55 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"2","w:name":"_Toc230122572"},"location":"/w:document/w:body/w:p[54]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"2"},"location":"/w:document/w:body/w:p[54]/w:bookmarkEnd"}]]
+1.2 系统开发环境
+
+[P70 section=2 loc=56 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P71 section=2 loc=57 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"3","w:name":"_Toc230122573"},"location":"/w:document/w:body/w:p[56]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"3"},"location":"/w:document/w:body/w:p[56]/w:bookmarkEnd"}]]
+1.3 主要技术与工具简介
+
+[P72 section=2 loc=58 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P73 section=2 loc=59 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"4","w:name":"_Toc230122574"},"location":"/w:document/w:body/w:p[58]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"4"},"location":"/w:document/w:body/w:p[58]/w:bookmarkEnd"}]]
+二 需求分析
+
+[P74 section=2 loc=60 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"5","w:name":"_Toc230122575"},"location":"/w:document/w:body/w:p[59]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"5"},"location":"/w:document/w:body/w:p[59]/w:bookmarkEnd"}]]
+2.1 功能需求
+
+[P75 section=2 loc=61 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P76 section=2 loc=62 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"6","w:name":"_Toc230122576"},"location":"/w:document/w:body/w:p[61]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"6"},"location":"/w:document/w:body/w:p[61]/w:bookmarkEnd"}]]
+2.2 非功能需求（性能、安全性、可用性等）
+
+[P77 section=2 loc=63 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P78 section=2 loc=64 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P79 section=2 loc=65 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"7","w:name":"_Toc230122577"},"location":"/w:document/w:body/w:p[64]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"7"},"location":"/w:document/w:body/w:p[64]/w:bookmarkEnd"}]]
+三 系统设计
+
+[P80 section=2 loc=66 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"8","w:name":"_Toc230122578"},"location":"/w:document/w:body/w:p[65]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"8"},"location":"/w:document/w:body/w:p[65]/w:bookmarkEnd"}]]
+3.1 系统总体结构
+
+[P81 section=2 loc=67 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P82 section=2 loc=68 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"9","w:name":"_Toc230122579"},"location":"/w:document/w:body/w:p[67]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"9"},"location":"/w:document/w:body/w:p[67]/w:bookmarkEnd"}]]
+3.2 功能模块划分与设计
+
+[P83 section=2 loc=69 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P84 section=2 loc=70 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"10","w:name":"_Toc230122580"},"location":"/w:document/w:body/w:p[69]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"10"},"location":"/w:document/w:body/w:p[69]/w:bookmarkEnd"}]]
+ 3.2.1 表现层设计（接口设计）
+
+[P85 section=2 loc=71 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P86 section=2 loc=72 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"11","w:name":"_Toc230122581"},"location":"/w:document/w:body/w:p[71]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"11"},"location":"/w:document/w:body/w:p[71]/w:bookmarkEnd"}]]
+ 3.2.2 业务层设计（核心业务逻辑、方法实现）
+
+[P87 section=2 loc=73 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P88 section=2 loc=74 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"12","w:name":"_Toc230122582"},"location":"/w:document/w:body/w:p[73]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"12"},"location":"/w:document/w:body/w:p[73]/w:bookmarkEnd"}]]
+ 3.2.3 持久层设计（Mapper接口）
+
+[P89 section=2 loc=75 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P90 section=2 loc=76 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"13","w:name":"_Toc230122583"},"location":"/w:document/w:body/w:p[75]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"13"},"location":"/w:document/w:body/w:p[75]/w:bookmarkEnd"}]]
+3.3 数据库设计
+
+[P91 section=2 loc=77 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P92 section=2 loc=78 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"14","w:name":"_Toc230122584"},"location":"/w:document/w:body/w:p[77]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"14"},"location":"/w:document/w:body/w:p[77]/w:bookmarkEnd"}]]
+ 3.3.1 E-R图
+
+[P93 section=2 loc=79 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P94 section=2 loc=80 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"15","w:name":"_Toc230122585"},"location":"/w:document/w:body/w:p[79]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"15"},"location":"/w:document/w:body/w:p[79]/w:bookmarkEnd"}]]
+ 3.3.2 数据表结构
+
+[P95 section=2 loc=81 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P96 section=2 loc=82 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"16","w:name":"_Toc230122586"},"location":"/w:document/w:body/w:p[81]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"16"},"location":"/w:document/w:body/w:p[81]/w:bookmarkEnd"}]]
+3.4 界面设计
+
+[P97 section=2 loc=83 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P98 section=2 loc=84 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"17","w:name":"_Toc230122587"},"location":"/w:document/w:body/w:p[83]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"17"},"location":"/w:document/w:body/w:p[83]/w:bookmarkEnd"}]]
+四 系统实现
+
+[P99 section=2 loc=85 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P100 section=2 loc=86 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"18","w:name":"_Toc230122588"},"location":"/w:document/w:body/w:p[85]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"18"},"location":"/w:document/w:body/w:p[85]/w:bookmarkEnd"}]]
+4.1 开发环境配置
+
+[P101 section=2 loc=87 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P102 section=2 loc=88 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"19","w:name":"_Toc230122589"},"location":"/w:document/w:body/w:p[87]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"19"},"location":"/w:document/w:body/w:p[87]/w:bookmarkEnd"}]]
+4.3 主要功能模块实现
+
+[P103 section=2 loc=89 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"20","w:name":"_Toc230122590"},"location":"/w:document/w:body/w:p[88]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"20"},"location":"/w:document/w:body/w:p[88]/w:bookmarkEnd"}]]
+ 4.3.1 用户登录/注册模块
+
+[P104 section=2 loc=90 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P105 section=2 loc=91 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"21","w:name":"_Toc230122591"},"location":"/w:document/w:body/w:p[90]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"21"},"location":"/w:document/w:body/w:p[90]/w:bookmarkEnd"}]]
+ 4.3.2 业务功能模块1
+
+[P106 section=2 loc=92 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P107 section=2 loc=93 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"22","w:name":"_Toc230122592"},"location":"/w:document/w:body/w:p[92]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"22"},"location":"/w:document/w:body/w:p[92]/w:bookmarkEnd"}]]
+ 4.3.3 业务功能模块2
+
+[P108 section=2 loc=94 indent={"firstLine":"425"} spacing=@v6]
+替换成实际模块名称，有多个要写多个
+
+[P109 section=2 loc=95 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P110 section=2 loc=96 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"23","w:name":"_Toc230122593"},"location":"/w:document/w:body/w:p[95]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"23"},"location":"/w:document/w:body/w:p[95]/w:bookmarkEnd"}]]
+五 系统测试
+
+[P111 section=2 loc=97 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"24","w:name":"_Toc230122594"},"location":"/w:document/w:body/w:p[96]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"24"},"location":"/w:document/w:body/w:p[96]/w:bookmarkEnd"}]]
+5.1 测试环境
+
+[P112 section=2 loc=98 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P113 section=2 loc=99 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"25","w:name":"_Toc230122595"},"location":"/w:document/w:body/w:p[98]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"25"},"location":"/w:document/w:body/w:p[98]/w:bookmarkEnd"}]]
+5.2 功能测试用例及结果
+
+[P114 section=2 loc=100 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P115 section=2 loc=101 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"26","w:name":"_Toc230122596"},"location":"/w:document/w:body/w:p[100]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"26"},"location":"/w:document/w:body/w:p[100]/w:bookmarkEnd"}]]
+5.3 性能与兼容性测试（如有）
+
+[P116 section=2 loc=102 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P117 section=2 loc=103 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"27","w:name":"_Toc230122597"},"location":"/w:document/w:body/w:p[102]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"27"},"location":"/w:document/w:body/w:p[102]/w:bookmarkEnd"}]]
+六 部署与运行说明
+
+[P118 section=2 loc=104 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P119 section=2 loc=105 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"28","w:name":"_Toc230122598"},"location":"/w:document/w:body/w:p[104]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"28"},"location":"/w:document/w:body/w:p[104]/w:bookmarkEnd"}]]
+6.1 部署步骤
+
+[P120 section=2 loc=106 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P121 section=2 loc=107 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"29","w:name":"_Toc230122599"},"location":"/w:document/w:body/w:p[106]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"29"},"location":"/w:document/w:body/w:p[106]/w:bookmarkEnd"}]]
+6.2 系统运行环境要求与访问方式
+
+[P122 section=2 loc=108 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P123 section=2 loc=109 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"30","w:name":"_Toc230122600"},"location":"/w:document/w:body/w:p[108]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"30"},"location":"/w:document/w:body/w:p[108]/w:bookmarkEnd"}]]
+七 总结与展望
+
+[P124 section=2 loc=110 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P125 section=2 loc=111 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"31","w:name":"_Toc230122601"},"location":"/w:document/w:body/w:p[110]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"31"},"location":"/w:document/w:body/w:p[110]/w:bookmarkEnd"}]]
+7.1 项目总结
+
+[P126 section=2 loc=112 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P127 section=2 loc=113 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"32","w:name":"_Toc230122602"},"location":"/w:document/w:body/w:p[112]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"32"},"location":"/w:document/w:body/w:p[112]/w:bookmarkEnd"}]]
+7.2 遇到的问题及解决方法
+
+[P128 section=2 loc=114 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P129 section=2 loc=115 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"33","w:name":"_Toc230122603"},"location":"/w:document/w:body/w:p[114]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"33"},"location":"/w:document/w:body/w:p[114]/w:bookmarkEnd"}]]
+7.3 系统不足与改进方向
+
+[P130 section=2 loc=116 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P131 section=2 loc=117 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P132 section=2 loc=118 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"34","w:name":"_Toc230122604"},"location":"/w:document/w:body/w:p[117]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"34"},"location":"/w:document/w:body/w:p[117]/w:bookmarkEnd"}]]
+附录（可选）
+
+[P133 section=2 loc=119 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"35","w:name":"_Toc230122605"},"location":"/w:document/w:body/w:p[118]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"35"},"location":"/w:document/w:body/w:p[118]/w:bookmarkEnd"}]]
+附录1：主要源代码目录结构
+
+[P134 section=2 loc=120 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P135 section=2 loc=121 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"36","w:name":"_Toc230122606"},"location":"/w:document/w:body/w:p[120]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"36"},"location":"/w:document/w:body/w:p[120]/w:bookmarkEnd"}]]
+附录2：数据库建表SQL脚本
+
+[P136 section=2 loc=122 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P137 section=2 loc=123 align="left" spacing=@v4 tabs=@v5 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"37","w:name":"_Toc230122607"},"location":"/w:document/w:body/w:p[122]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"37"},"location":"/w:document/w:body/w:p[122]/w:bookmarkEnd"}]]
+附录3：系统运行截图
+
+[P138 section=2 loc=124 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P139 section=2 loc=125 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P140 section=2 loc=126 indent={"firstLine":"425"} spacing=@v6]
+<empty/>
+
+[P141 section=2 loc=127 spacing=@v6]
+报告格式要求（最终报告中删除此内容，并更新目录部分的页码）：
+
+[P142 section=2 loc=128 style="af3" indent={"firstLine":"482"} spacing=@v7]
+1、报告力求文字通顺、简练，层次清晰；
+
+[P143 section=2 loc=129 style="af3" indent={"firstLine":"482"} spacing=@v7]
+2、目录采用小四号黑体
+
+[P144 section=2 loc=130 style="af3" indent={"firstLine":"482"} spacing=@v7]
+3、正文字体与字号严格按照规定要求：
+
+[P145 section=2 loc=131 style="af3" indent=@v8 spacing=@v7]
+一 ……（标题，黑体，四号）
+
+[P146 section=2 loc=132 style="af3" indent=@v8 spacing=@v7]
+1.1……（小标题，黑体，小四）
+
+[P147 section=2 loc=133 style="af3" indent={"leftChars":"370","left":"777","firstLine":"482"} spacing=@v7]
+正文内容，宋体小四号，行距20磅
+
+[P148 section=2 loc=134 style="af3" indent=@v8 spacing=@v7]
+二 ……（标题，黑体，四号）
+
+[P149 section=2 loc=135 style="af3" indent=@v8 spacing=@v7]
+2.1……（小标题，黑体，小四）
+
+[P150 section=2 loc=136 style="af3" indent={"firstLine":"482"} spacing=@v7]
+4、装订顺序：实习报告封面—目录—报告正文—附录（可选）。
+
+[P151 section=2 loc=137 spacing=@v6]
+<empty/>

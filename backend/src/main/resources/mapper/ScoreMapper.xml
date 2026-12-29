@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jxust.score.mapper.ScoreMapper">
+
+    <resultMap id="scoreMap" type="com.jxust.score.entity.Score">
+        <id column="id" property="id"/>
+        <result column="student_id" property="studentId"/>
+        <result column="course_id" property="courseId"/>
+        <result column="usual_score" property="usualScore"/>
+        <result column="exam_score" property="examScore"/>
+        <result column="total_score" property="totalScore"/>
+        <result column="grade" property="grade"/>
+        <result column="remark" property="remark"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="student_no" property="studentNo"/>
+        <result column="student_name" property="studentName"/>
+        <result column="course_name" property="courseName"/>
+        <result column="class_name" property="className"/>
+    </resultMap>
+
+    <sql id="scoreJoin">
+        FROM score sc
+        LEFT JOIN student s ON sc.student_id = s.id
+        LEFT JOIN sys_user u ON s.user_id = u.id
+        LEFT JOIN course co ON sc.course_id = co.id
+        LEFT JOIN clazz c ON co.class_id = c.id
+    </sql>
+
+    <select id="selectByCondition" resultMap="scoreMap">
+        SELECT sc.id, sc.student_id, sc.course_id, sc.usual_score, sc.exam_score,
+               sc.total_score, sc.grade, sc.remark, sc.update_time,
+               s.student_no, u.real_name AS student_name, co.course_name, c.class_name
+        <include refid="scoreJoin"/>
+        <where>
+            <if test="studentId != null">AND sc.student_id = #{studentId}</if>
+            <if test="courseId != null">AND sc.course_id = #{courseId}</if>
+            <if test="keyword != null and keyword != ''">
+                AND (u.real_name LIKE CONCAT('%', #{keyword}, '%')
+                     OR s.student_no LIKE CONCAT('%', #{keyword}, '%'))
+            </if>
+        </where>
+        ORDER BY co.id, s.student_no
+    </select>
+
+    <select id="selectById" resultMap="scoreMap">
+        SELECT sc.id, sc.student_id, sc.course_id, sc.usual_score, sc.exam_score,
+               sc.total_score, sc.grade, sc.remark, sc.update_time,
+               s.student_no, u.real_name AS student_name, co.course_name, c.class_name
+        <include refid="scoreJoin"/>
+        WHERE sc.id = #{id}
+    </select>
+
+    <select id="selectByStudentAndCourse" resultMap="scoreMap">
+        SELECT sc.id, sc.student_id, sc.course_id, sc.usual_score, sc.exam_score,
+               sc.total_score, sc.grade, sc.remark, sc.update_time
+        FROM score sc
+        WHERE sc.student_id = #{studentId} AND sc.course_id = #{courseId}
+    </select>
+
+    <insert id="insert" parameterType="com.jxust.score.entity.Score" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO score (student_id, course_id, usual_score, exam_score, total_score, grade, remark)
+        VALUES (#{studentId}, #{courseId}, #{usualScore}, #{examScore}, #{totalScore}, #{grade}, #{remark})
+    </insert>
+
+    <update id="update" parameterType="com.jxust.score.entity.Score">
+        UPDATE score
+        SET usual_score = #{usualScore},
+            exam_score = #{examScore},
+            total_score = #{totalScore},
+            grade = #{grade},
+            remark = #{remark}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM score WHERE id = #{id}
+    </delete>
+
+    <select id="selectCourseStatistics" resultType="java.util.Map">
+        SELECT co.id AS courseId,
+               co.course_name AS courseName,
+               COUNT(sc.id) AS studentCount,
+               ROUND(AVG(sc.total_score), 1) AS avgScore,
+               ROUND(MAX(sc.total_score), 1) AS maxScore,
+               ROUND(MIN(sc.total_score), 1) AS minScore,
+               SUM(CASE WHEN sc.total_score >= 60 THEN 1 ELSE 0 END) AS passCount,
+               ROUND(SUM(CASE WHEN sc.total_score >= 60 THEN 1 ELSE 0 END) / COUNT(sc.id) * 100, 1) AS passRate
+        FROM course co
+        LEFT JOIN score sc ON co.id = sc.course_id
+        GROUP BY co.id, co.course_name
+        ORDER BY co.id
+    </select>
+
+    <select id="selectGradeDistribution" resultType="java.util.Map">
+        SELECT grade, COUNT(*) AS count
+        FROM score
+        GROUP BY grade
+        ORDER BY FIELD(grade, '优秀', '良好', '中等', '及格', '不及格')
+    </select>
+</mapper>

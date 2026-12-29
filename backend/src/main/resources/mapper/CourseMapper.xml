@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jxust.score.mapper.CourseMapper">
+
+    <resultMap id="courseMap" type="com.jxust.score.entity.Course">
+        <id column="id" property="id"/>
+        <result column="course_name" property="courseName"/>
+        <result column="course_code" property="courseCode"/>
+        <result column="credit" property="credit"/>
+        <result column="hours" property="hours"/>
+        <result column="major_id" property="majorId"/>
+        <result column="teacher_id" property="teacherId"/>
+        <result column="semester" property="semester"/>
+        <result column="class_id" property="classId"/>
+        <result column="major_name" property="majorName"/>
+        <result column="teacher_name" property="teacherName"/>
+        <result column="class_name" property="className"/>
+    </resultMap>
+
+    <sql id="courseJoin">
+        FROM course co
+        LEFT JOIN major m ON co.major_id = m.id
+        LEFT JOIN teacher t ON co.teacher_id = t.id
+        LEFT JOIN sys_user tu ON t.user_id = tu.id
+        LEFT JOIN clazz c ON co.class_id = c.id
+    </sql>
+
+    <select id="selectByCondition" resultMap="courseMap">
+        SELECT co.id, co.course_name, co.course_code, co.credit, co.hours, co.major_id,
+               co.teacher_id, co.semester, co.class_id,
+               m.major_name, tu.real_name AS teacher_name, c.class_name
+        <include refid="courseJoin"/>
+        <where>
+            <if test="majorId != null">AND co.major_id = #{majorId}</if>
+            <if test="classId != null">AND co.class_id = #{classId}</if>
+            <if test="teacherId != null">AND co.teacher_id = #{teacherId}</if>
+            <if test="keyword != null and keyword != ''">
+                AND (co.course_name LIKE CONCAT('%', #{keyword}, '%')
+                     OR co.course_code LIKE CONCAT('%', #{keyword}, '%'))
+            </if>
+        </where>
+        ORDER BY co.id
+    </select>
+
+    <select id="selectById" resultMap="courseMap">
+        SELECT co.id, co.course_name, co.course_code, co.credit, co.hours, co.major_id,
+               co.teacher_id, co.semester, co.class_id,
+               m.major_name, tu.real_name AS teacher_name, c.class_name
+        <include refid="courseJoin"/>
+        WHERE co.id = #{id}
+    </select>
+
+    <insert id="insert" parameterType="com.jxust.score.entity.Course" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO course (course_name, course_code, credit, hours, major_id, teacher_id, semester, class_id)
+        VALUES (#{courseName}, #{courseCode}, #{credit}, #{hours}, #{majorId}, #{teacherId}, #{semester}, #{classId})
+    </insert>
+
+    <update id="update" parameterType="com.jxust.score.entity.Course">
+        UPDATE course
+        SET course_name = #{courseName},
+            course_code = #{courseCode},
+            credit = #{credit},
+            hours = #{hours},
+            major_id = #{majorId},
+            teacher_id = #{teacherId},
+            semester = #{semester},
+            class_id = #{classId}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM course WHERE id = #{id}
+    </delete>
+</mapper>

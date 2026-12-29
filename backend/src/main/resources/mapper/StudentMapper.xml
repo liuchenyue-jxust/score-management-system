@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jxust.score.mapper.StudentMapper">
+
+    <resultMap id="studentMap" type="com.jxust.score.entity.Student">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="student_no" property="studentNo"/>
+        <result column="major_id" property="majorId"/>
+        <result column="class_id" property="classId"/>
+        <result column="enroll_year" property="enrollYear"/>
+        <result column="real_name" property="realName"/>
+        <result column="gender" property="gender"/>
+        <result column="major_name" property="majorName"/>
+        <result column="class_name" property="className"/>
+    </resultMap>
+
+    <sql id="studentJoin">
+        FROM student s
+        LEFT JOIN sys_user u ON s.user_id = u.id
+        LEFT JOIN major m ON s.major_id = m.id
+        LEFT JOIN clazz c ON s.class_id = c.id
+    </sql>
+
+    <select id="selectByCondition" resultMap="studentMap">
+        SELECT s.id, s.user_id, s.student_no, s.major_id, s.class_id, s.enroll_year,
+               u.real_name, u.gender, m.major_name, c.class_name
+        <include refid="studentJoin"/>
+        <where>
+            <if test="majorId != null">AND s.major_id = #{majorId}</if>
+            <if test="classId != null">AND s.class_id = #{classId}</if>
+            <if test="keyword != null and keyword != ''">
+                AND (u.real_name LIKE CONCAT('%', #{keyword}, '%')
+                     OR s.student_no LIKE CONCAT('%', #{keyword}, '%'))
+            </if>
+        </where>
+        ORDER BY s.student_no
+    </select>
+
+    <select id="selectById" resultMap="studentMap">
+        SELECT s.id, s.user_id, s.student_no, s.major_id, s.class_id, s.enroll_year,
+               u.real_name, u.gender, m.major_name, c.class_name
+        <include refid="studentJoin"/>
+        WHERE s.id = #{id}
+    </select>
+
+    <select id="selectByUserId" resultMap="studentMap">
+        SELECT s.id, s.user_id, s.student_no, s.major_id, s.class_id, s.enroll_year,
+               u.real_name, u.gender, m.major_name, c.class_name
+        <include refid="studentJoin"/>
+        WHERE s.user_id = #{userId}
+    </select>
+
+    <insert id="insert" parameterType="com.jxust.score.entity.Student" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO student (user_id, student_no, major_id, class_id, enroll_year)
+        VALUES (#{userId}, #{studentNo}, #{majorId}, #{classId}, #{enrollYear})
+    </insert>
+
+    <update id="update" parameterType="com.jxust.score.entity.Student">
+        UPDATE student
+        SET student_no = #{studentNo},
+            major_id = #{majorId},
+            class_id = #{classId},
+            enroll_year = #{enrollYear}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM student WHERE id = #{id}
+    </delete>
+</mapper>

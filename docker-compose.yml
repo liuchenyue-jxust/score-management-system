@@ -1,0 +1,41 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: score-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456
+      MYSQL_DATABASE: score_management
+      TZ: Asia/Shanghai
+    ports:
+      # 宿主机映射 3307，避免与本机 MySQL80 服务的 3306 冲突
+      - "3307:3306"
+    volumes:
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+      - ./sql/02_data.sql:/docker-entrypoint-initdb.d/02_data.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-p123456"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: ./backend
+    container_name: score-backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USER: root
+      DB_PASSWORD: 123456
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build: ./frontend
+    container_name: score-frontend
+    depends_on:
+      - backend
+    ports:
+      - "80:80"

@@ -1,0 +1,52 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.jxust:score-management-system >------------------
+[INFO] Building score-management-system 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.1.4:run (default-cli) > test-compile @ score-management-system >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ score-management-system ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 7 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ score-management-system ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ score-management-system ---
+[INFO] skip non existing resourceDirectory C:\Users\�����h\Doubao\chats\2026-12-24\new-chat\score-management-system\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ score-management-system ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:4.1.4:run (default-cli) < test-compile @ score-management-system <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.1.4:run (default-cli) @ score-management-system ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.4)
+
+2026-12-24T10:45:25.377+08:00  INFO 53020 --- [score-management-system] [           main] com.jxust.score.ScoreApplication         : Starting ScoreApplication using Java 17.0.21.1 with PID 53020 (C:\Users\�����h\Doubao\chats\2026-12-24\new-chat\score-management-system\backend\target\classes started by �����h in C:\Users\�����h\Doubao\chats\2026-12-24\new-chat\score-management-system\backend)
+2026-12-24T10:45:25.381+08:00  INFO 53020 --- [score-management-system] [           main] com.jxust.score.ScoreApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T10:45:26.644+08:00  INFO 53020 --- [score-management-system] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-24T10:45:26.663+08:00  INFO 53020 --- [score-management-system] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T10:45:26.664+08:00  INFO 53020 --- [score-management-system] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-24T10:45:26.755+08:00  INFO 53020 --- [score-management-system] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1314 ms
+2026-12-24T10:45:27.568+08:00  INFO 53020 --- [score-management-system] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-24T10:45:27.575+08:00  INFO 53020 --- [score-management-system] [           main] com.jxust.score.ScoreApplication         : Started ScoreApplication in 2.861 seconds (process running for 3.401)
+2026-12-24T10:45:58.676+08:00  INFO 53020 --- [score-management-system] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-24T10:45:58.676+08:00  INFO 53020 --- [score-management-system] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-24T10:45:58.677+08:00  INFO 53020 --- [score-management-system] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-24T10:45:58.879+08:00  INFO 53020 --- [score-management-system] [nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T10:45:59.093+08:00  INFO 53020 --- [score-management-system] [nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2419264d
+2026-12-24T10:45:59.097+08:00  INFO 53020 --- [score-management-system] [nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T10:52:52.493+08:00  WARN 53020 --- [score-management-system] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=53s171ms958?s500ns).

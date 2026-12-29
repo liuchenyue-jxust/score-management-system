@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jxust.score.mapper.ClazzMapper">
+
+    <resultMap id="clazzMap" type="com.jxust.score.entity.Clazz">
+        <id column="id" property="id"/>
+        <result column="class_name" property="className"/>
+        <result column="major_id" property="majorId"/>
+        <result column="grade" property="grade"/>
+        <result column="advisor" property="advisor"/>
+        <result column="major_name" property="majorName"/>
+    </resultMap>
+
+    <select id="selectByCondition" resultMap="clazzMap">
+        SELECT c.id, c.class_name, c.major_id, c.grade, c.advisor, m.major_name
+        FROM clazz c
+        LEFT JOIN major m ON c.major_id = m.id
+        <where>
+            <if test="majorId != null">AND c.major_id = #{majorId}</if>
+        </where>
+        ORDER BY c.id
+    </select>
+
+    <select id="selectById" resultMap="clazzMap">
+        SELECT c.id, c.class_name, c.major_id, c.grade, c.advisor, m.major_name
+        FROM clazz c
+        LEFT JOIN major m ON c.major_id = m.id
+        WHERE c.id = #{id}
+    </select>
+
+    <insert id="insert" parameterType="com.jxust.score.entity.Clazz" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO clazz (class_name, major_id, grade, advisor)
+        VALUES (#{className}, #{majorId}, #{grade}, #{advisor})
+    </insert>
+
+    <update id="update" parameterType="com.jxust.score.entity.Clazz">
+        UPDATE clazz
+        SET class_name = #{className},
+            major_id = #{majorId},
+            grade = #{grade},
+            advisor = #{advisor}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM clazz WHERE id = #{id}
+    </delete>
+</mapper>
